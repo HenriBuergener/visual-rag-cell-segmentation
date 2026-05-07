@@ -1,0 +1,26 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.vscode/
+.idea/
+
+# Generated output directories
+results/
+outputs/
+SAM3_*_Results/
+SAM3_Tiling_Filtered_*/
+Cellpose_Optimization_Results/
+StarDist_Optimization_Results/
+Diagnosis_Plots/
+Final_Thesis_Evaluation_Extended_mAP/
+
+# Generated metric files
+*.log
+ground_truth_optimizations*.json
+sam3_results*.json
+dice_scores*.json
+tiling_filter_results*.csv

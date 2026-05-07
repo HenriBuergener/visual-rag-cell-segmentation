@@ -1,0 +1,32 @@
+# Core deep-learning stack
+torch==2.1.2
+torchvision
+transformers>=4.56.0
+
+# Vector retrieval
+faiss-cpu==1.7.4
+
+# Image I/O and processing
+opencv-python-headless==4.11.0.86
+Pillow==10.4.0
+tifffile
+
+# Numerics, stats, plotting
+numpy<2
+pandas
+scipy
+scikit-image
+scikit-learn
+matplotlib
+seaborn
+tqdm
+
+# Bayesian optimisation (used in evaluation/)
+optuna>=3.0,<4.0
+
+# Specialist baselines
+cellpose==3.0.10
+stardist==0.8.5
+
+# NOTE: SAM 3 is not on PyPI yet. Install it separately, e.g.:
+#   pip install git+https://github.com/facebookresearch/sam3
